@@ -1,0 +1,22 @@
+.ext-dialog {
+  position: absolute;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  padding: 10px;
+  z-index: 9999;
+  font-size: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  width: 220px;
+}
+
+.ext-dialog input[type="text"] {
+  width: 100%;
+  margin-top: 5px;
+}
+
+.ext-dialog button {
+  margin-top: 6px;
+  margin-right: 6px;
+  font-size: 11px;
+  cursor: pointer;
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CPI Externalizer Options</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 15px; }
+    input { margin: 5px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { border: 1px solid #ccc; padding: 6px; text-align: left; }
+    th { background: #f4f4f4; }
+    button { cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <h3>Predefined Externalized Names</h3>
+
+  <table id="mapTable">
+    <tr>
+      <th>Name</th>
+      <th>Externalized Name</th>
+      <th>Action</th>
+    </tr>
+  </table>
+
+  <h4>Add New</h4>
+
+  <input id="key" placeholder="receiverUrl" />
+  <input id="val" placeholder="Receiver_Name" />
+  <button id="add">Add</button>
+
+  <script src="options.js"></script>
+</body>
+</html>
